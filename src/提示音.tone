@@ -1,0 +1,1261 @@
+{
+ "uuid": "1",
+ "enable": true,
+ "current": "tone_en",
+ "group": [
+  {
+   "title": "tone_en",
+   "configName": "TCFG_TONE_EN_ENABLE",
+   "files": [
+    {
+     "name": "数字0",
+     "path": "D:\\JL_Files\\Case_Files\\OWS920\\VP\\Spatial Audio Off - 空间音频关.wav",
+     "default": true,
+     "enable": true,
+     "outputName": "0",
+     "format": {
+      "value": "wts",
+      "simpleRate": "16000",
+      "bitRate": 16000,
+      "vad": 0,
+      "priority": 1
+     },
+     "sizeKey": "76842ff4",
+     "size": 3666
+    },
+    {
+     "name": "数字1",
+     "path": "D:\\JL_Files\\Case_Files\\OWS920\\VP\\Spatial Audio - 空间音频开.wav",
+     "default": true,
+     "enable": true,
+     "outputName": "1",
+     "format": {
+      "value": "wts",
+      "simpleRate": "16000",
+      "bitRate": 16000,
+      "vad": 0,
+      "priority": 1
+     },
+     "sizeKey": "a8400b8d",
+     "size": 3425
+    },
+    {
+     "name": "数字2",
+     "path": "%TOOL_PATH%\\resource\\earphone\\英文\\2.mp3",
+     "outputName": "2",
+     "default": true,
+     "enable": false,
+     "format": {
+      "value": "wts",
+      "simpleRate": "16000",
+      "bitRate": 16000,
+      "vad": 0,
+      "priority": 1
+     },
+     "sizeKey": "aa3961ae",
+     "size": 1538
+    },
+    {
+     "name": "数字3",
+     "path": "%TOOL_PATH%\\resource\\earphone\\英文\\3.mp3",
+     "outputName": "3",
+     "default": true,
+     "enable": false,
+     "format": {
+      "value": "wts",
+      "simpleRate": "16000",
+      "bitRate": 16000,
+      "vad": 0,
+      "priority": 1
+     },
+     "sizeKey": "28f4b48c",
+     "size": 1595
+    },
+    {
+     "name": "数字4",
+     "path": "%TOOL_PATH%\\resource\\earphone\\英文\\4.mp3",
+     "outputName": "4",
+     "default": true,
+     "enable": false,
+     "format": {
+      "value": "wts",
+      "simpleRate": "16000",
+      "bitRate": 16000,
+      "vad": 0,
+      "priority": 1
+     },
+     "sizeKey": "88c2a931",
+     "size": 1776
+    },
+    {
+     "name": "数字5",
+     "path": "%TOOL_PATH%\\resource\\earphone\\英文\\5.mp3",
+     "outputName": "5",
+     "default": true,
+     "enable": false,
+     "format": {
+      "value": "wts",
+      "simpleRate": "16000",
+      "bitRate": 16000,
+      "vad": 0,
+      "priority": 1
+     },
+     "sizeKey": "810f148b",
+     "size": 1357
+    },
+    {
+     "name": "数字6",
+     "path": "%TOOL_PATH%\\resource\\earphone\\英文\\6.mp3",
+     "outputName": "6",
+     "default": true,
+     "enable": false,
+     "format": {
+      "value": "wts",
+      "simpleRate": "16000",
+      "bitRate": 16000,
+      "vad": 0,
+      "priority": 1
+     },
+     "sizeKey": "8710d762",
+     "size": 2103
+    },
+    {
+     "name": "数字7",
+     "path": "%TOOL_PATH%\\resource\\earphone\\英文\\7.mp3",
+     "outputName": "7",
+     "default": true,
+     "enable": false,
+     "format": {
+      "value": "wts",
+      "simpleRate": "16000",
+      "bitRate": 16000,
+      "vad": 0,
+      "priority": 1
+     },
+     "sizeKey": "883da1c0",
+     "size": 2037
+    },
+    {
+     "name": "数字8",
+     "path": "%TOOL_PATH%\\resource\\earphone\\英文\\8.mp3",
+     "outputName": "8",
+     "default": true,
+     "enable": false,
+     "format": {
+      "value": "wts",
+      "simpleRate": "16000",
+      "bitRate": 16000,
+      "vad": 0,
+      "priority": 1
+     },
+     "sizeKey": "98bfefd1",
+     "size": 1468
+    },
+    {
+     "name": "开机",
+     "path": "D:\\JL_Files\\Case_Files\\OWS920\\VP\\Power on - 开机.mp3",
+     "outputName": "power_on",
+     "default": true,
+     "enable": true,
+     "format": {
+      "value": "wts",
+      "simpleRate": "16000",
+      "bitRate": 16000,
+      "vad": 0,
+      "priority": 1
+     },
+     "sizeKey": "4453d9a8",
+     "size": 2589
+    },
+    {
+     "name": "关机",
+     "path": "D:\\JL_Files\\Case_Files\\OWS920\\VP\\Power off - 关机.mp3",
+     "outputName": "power_off",
+     "default": true,
+     "enable": true,
+     "format": {
+      "value": "wts",
+      "simpleRate": "16000",
+      "bitRate": 16000,
+      "vad": 0,
+      "priority": 1
+     },
+     "sizeKey": "38e4dd99",
+     "size": 2667
+    },
+    {
+     "name": "低电",
+     "path": "D:\\JL_Files\\Case_Files\\OWS920\\VP\\Low Battery - 低电量.mp3",
+     "outputName": "low_power",
+     "default": true,
+     "enable": true,
+     "format": {
+      "value": "wts",
+      "simpleRate": "16000",
+      "bitRate": 16000,
+      "vad": 0,
+      "priority": 1
+     },
+     "sizeKey": "1cd254e3",
+     "size": 2789
+    },
+    {
+     "name": "最大音量",
+     "path": "D:\\JL_Files\\Case_Files\\OWS920\\VP\\Max Vol - 最大音量.mp3",
+     "outputName": "vol_max",
+     "default": true,
+     "enable": false,
+     "format": {
+      "value": "wts",
+      "simpleRate": "16000",
+      "bitRate": 16000,
+      "vad": 0,
+      "priority": 1
+     },
+     "sizeKey": "78d66398",
+     "size": 2750
+    },
+    {
+     "name": "连接成功",
+     "path": "D:\\JL_Files\\Case_Files\\OWS920\\VP\\Connected - 连接成功.mp3",
+     "outputName": "bt_conn",
+     "default": true,
+     "enable": true,
+     "format": {
+      "value": "wts",
+      "simpleRate": "16000",
+      "bitRate": 16000,
+      "vad": 0,
+      "priority": 1
+     },
+     "sizeKey": "73bc72d5",
+     "size": 2191
+    },
+    {
+     "name": "连接断开",
+     "path": "D:\\JL_Files\\Case_Files\\OWS920\\VP\\Disconnected - 断开连接.mp3",
+     "outputName": "bt_dconn",
+     "default": true,
+     "enable": true,
+     "format": {
+      "value": "wts",
+      "simpleRate": "16000",
+      "bitRate": 16000,
+      "vad": 0,
+      "priority": 1
+     },
+     "sizeKey": "f1227eb3",
+     "size": 2787
+    },
+    {
+     "name": "响铃",
+     "path": "%TOOL_PATH%\\resource\\earphone\\ring.sin",
+     "outputName": "ring",
+     "default": true,
+     "enable": true,
+     "format": {
+      "value": "sin"
+     },
+     "sizeKey": "dcf4a209",
+     "size": 44
+    },
+    {
+     "name": "进入游戏模式",
+     "path": "D:\\JL_Files\\Case_Files\\OWS920\\VP\\Game Mode - 游戏模式.mp3",
+     "outputName": "game_in",
+     "default": true,
+     "enable": true,
+     "format": {
+      "value": "wts",
+      "simpleRate": "16000",
+      "bitRate": 16000,
+      "vad": 0,
+      "priority": 1
+     },
+     "sizeKey": "e8a47569",
+     "size": 1878
+    },
+    {
+     "name": "退出游戏模式",
+     "path": "D:\\JL_Files\\Case_Files\\OWS920\\VP\\Music Mode - 音乐模式.mp3",
+     "outputName": "game_out",
+     "default": true,
+     "enable": true,
+     "format": {
+      "value": "wts",
+      "simpleRate": "16000",
+      "bitRate": 16000,
+      "vad": 0,
+      "priority": 1
+     },
+     "sizeKey": "c1cf7fce",
+     "size": 2546
+    },
+    {
+     "name": "TWS连接",
+     "path": "%TOOL_PATH%\\resource\\earphone\\tws_conn.sin",
+     "outputName": "tws_conn",
+     "default": true,
+     "enable": false,
+     "format": {
+      "value": "sin"
+     },
+     "sizeKey": "19f5064",
+     "size": 44
+    },
+    {
+     "name": "TWS断开",
+     "path": "%TOOL_PATH%\\resource\\earphone\\tws_dconn.sin",
+     "outputName": "tws_dconn",
+     "default": true,
+     "enable": false,
+     "format": {
+      "value": "sin"
+     },
+     "sizeKey": "4ad9956a",
+     "size": 64
+    },
+    {
+     "name": "默认",
+     "path": "%TOOL_PATH%\\resource\\earphone\\normal.sin",
+     "outputName": "normal",
+     "default": true,
+     "enable": false,
+     "format": {
+      "value": "sin"
+     },
+     "sizeKey": "b5f2cce2",
+     "size": 44
+    },
+    {
+     "name": "ANC开",
+     "path": "%TOOL_PATH%\\resource\\earphone\\英文\\anc_on.wav",
+     "outputName": "anc_on",
+     "default": true,
+     "enable": false,
+     "format": {
+      "value": "wts",
+      "simpleRate": "16000",
+      "bitRate": 16000,
+      "vad": 0,
+      "priority": 1
+     },
+     "sizeKey": "dc56281d",
+     "size": 2910
+    },
+    {
+     "name": "ANC关",
+     "path": "%TOOL_PATH%\\resource\\earphone\\英文\\anc_off.wav",
+     "outputName": "anc_off",
+     "default": true,
+     "enable": false,
+     "format": {
+      "value": "wts",
+      "simpleRate": "16000",
+      "bitRate": 16000,
+      "vad": 0,
+      "priority": 1
+     },
+     "sizeKey": "ee583bdb",
+     "size": 2906
+    },
+    {
+     "name": "通透模式",
+     "path": "%TOOL_PATH%\\resource\\earphone\\英文\\anc_trans.wav",
+     "outputName": "anc_trans",
+     "default": true,
+     "enable": false,
+     "format": {
+      "value": "wts",
+      "simpleRate": "16000",
+      "bitRate": 16000,
+      "vad": 0,
+      "priority": 1
+     },
+     "sizeKey": "2e970c48",
+     "size": 3251
+    },
+    {
+     "name": "按键音",
+     "path": "%TOOL_PATH%\\resource\\earphone\\key_tone.sin",
+     "outputName": "key_tone",
+     "default": true,
+     "enable": false,
+     "format": {
+      "value": "sin"
+     },
+     "sizeKey": "b6873b7",
+     "size": 44
+    },
+    {
+     "name": "bt模式",
+     "path": "D:\\JL_Files\\Case_Files\\OWS920\\VP\\Pairing - 配对中.mp3",
+     "outputName": "bt",
+     "format": {
+      "value": "wts",
+      "simpleRate": "16000",
+      "bitRate": 16000,
+      "vad": 0,
+      "priority": 1
+     },
+     "enable": true,
+     "sizeKey": "abac5fdc",
+     "size": 1639
+    },
+    {
+     "name": "linein模式",
+     "path": "%TOOL_PATH%\\resource\\earphone\\英文\\linein_en.mp3",
+     "outputName": "linein",
+     "format": {
+      "value": "wts",
+      "simpleRate": "16000",
+      "bitRate": 16000,
+      "vad": 0,
+      "priority": 1
+     },
+     "enable": false,
+     "sizeKey": "2d5a8955",
+     "size": 2996
+    },
+    {
+     "name": "pc模式",
+     "path": "%TOOL_PATH%\\resource\\earphone\\英文\\pc.mp3",
+     "outputName": "pc",
+     "format": {
+      "value": "wts",
+      "simpleRate": "16000",
+      "bitRate": 16000,
+      "vad": 0,
+      "priority": 1
+     },
+     "enable": false,
+     "sizeKey": "c1b4a0c2",
+     "size": 2981
+    },
+    {
+     "name": "music模式",
+     "path": "%TOOL_PATH%\\resource\\earphone\\英文\\music.mp3",
+     "outputName": "music",
+     "format": {
+      "value": "wts",
+      "simpleRate": "16000",
+      "bitRate": 16000,
+      "vad": 0,
+      "priority": 1
+     },
+     "enable": false,
+     "sizeKey": "9c62969d",
+     "size": 1711
+    },
+    {
+     "name": "耳道自适应",
+     "path": "%TOOL_PATH%\\resource\\earphone\\英文\\adaptive.wav",
+     "outputName": "adaptive",
+     "format": {
+      "value": "wts",
+      "simpleRate": "16000",
+      "bitRate": 16000,
+      "vad": 0,
+      "priority": 1
+     },
+     "sizeKey": "8c5e50b5",
+     "size": 2471
+    },
+    {
+     "name": "智能免摘开",
+     "path": "%TOOL_PATH%\\resource\\earphone\\ICSD_ADT\\spkchat_on.mp3",
+     "outputName": "spkchat_on",
+     "format": {
+      "value": "wts",
+      "simpleRate": "16000",
+      "bitRate": 16000,
+      "vad": 0,
+      "priority": 1
+     },
+     "sizeKey": "214e3d28",
+     "size": 3732
+    },
+    {
+     "name": "智能免摘关",
+     "path": "%TOOL_PATH%\\resource\\earphone\\ICSD_ADT\\spkchat_off.mp3",
+     "outputName": "spkchat_off",
+     "format": {
+      "value": "wts",
+      "simpleRate": "16000",
+      "bitRate": 16000,
+      "vad": 0,
+      "priority": 1
+     },
+     "sizeKey": "5f2195f7",
+     "size": 3629
+    },
+    {
+     "name": "风噪检测开",
+     "path": "%TOOL_PATH%\\resource\\earphone\\ICSD_ADT\\winddet_on.mp3",
+     "outputName": "winddet_on",
+     "format": {
+      "value": "wts",
+      "simpleRate": "16000",
+      "bitRate": 16000,
+      "vad": 0,
+      "priority": 1
+     },
+     "sizeKey": "f0598c2c",
+     "size": 3816
+    },
+    {
+     "name": "风噪检测关",
+     "path": "%TOOL_PATH%\\resource\\earphone\\ICSD_ADT\\winddet_off.mp3",
+     "outputName": "winddet_off",
+     "format": {
+      "value": "wts",
+      "simpleRate": "16000",
+      "bitRate": 16000,
+      "vad": 0,
+      "priority": 1
+     },
+     "sizeKey": "bd79f58a",
+     "size": 3660
+    },
+    {
+     "name": "广域点击开",
+     "path": "%TOOL_PATH%\\resource\\earphone\\ICSD_ADT\\wclick_on.mp3",
+     "outputName": "wclick_on",
+     "format": {
+      "value": "wts",
+      "simpleRate": "16000",
+      "bitRate": 16000,
+      "vad": 0,
+      "priority": 1
+     },
+     "sizeKey": "e92d679a",
+     "size": 3459
+    },
+    {
+     "name": "广域点击关",
+     "path": "%TOOL_PATH%\\resource\\earphone\\ICSD_ADT\\wclick_off.mp3",
+     "outputName": "wclick_off",
+     "format": {
+      "value": "wts",
+      "simpleRate": "16000",
+      "bitRate": 16000,
+      "vad": 0,
+      "priority": 1
+     },
+     "sizeKey": "56ca7e21",
+     "size": 3331
+    },
+    {
+     "name": "贴合度检测",
+     "path": "%TOOL_PATH%\\resource\\earphone\\fit_dec_on.wav",
+     "outputName": "fit_det_on",
+     "format": {
+      "value": "wts",
+      "simpleRate": "16000",
+      "bitRate": 16000,
+      "vad": 0,
+      "priority": 1
+     },
+     "sizeKey": "32b2ee8d",
+     "size": 5058
+    },
+    {
+     "name": "cis模式",
+     "path": "%TOOL_PATH%\\resource\\earphone\\英文\\cis_mode.mp3",
+     "outputName": "cis_mode",
+     "format": {
+      "value": "wts",
+      "simpleRate": "16000",
+      "bitRate": 16000,
+      "vad": 0,
+      "priority": 1
+     },
+     "sizeKey": "8bfbec6",
+     "size": 3184,
+     "enable": false
+    },
+    {
+     "name": "cis连接成功",
+     "path": "%TOOL_PATH%\\resource\\earphone\\英文\\cis_connect.mp3",
+     "outputName": "cis_conn",
+     "format": {
+      "value": "wts",
+      "simpleRate": "16000",
+      "bitRate": 16000,
+      "vad": 0,
+      "priority": 1
+     },
+     "sizeKey": "686c505d",
+     "size": 3480,
+     "enable": false
+    },
+    {
+     "name": "cis连接断开",
+     "path": "%TOOL_PATH%\\resource\\earphone\\英文\\cis_disconnect.mp3",
+     "outputName": "cis_dconn",
+     "format": {
+      "value": "wts",
+      "simpleRate": "16000",
+      "bitRate": 16000,
+      "vad": 0,
+      "priority": 1
+     },
+     "sizeKey": "78f2bd8b",
+     "size": 3854,
+     "enable": false
+    },
+    {
+     "name": "edr模式",
+     "path": "%TOOL_PATH%\\resource\\earphone\\英文\\edr_mode.mp3",
+     "outputName": "edr_mode",
+     "format": {
+      "value": "wts",
+      "simpleRate": "16000",
+      "bitRate": 16000,
+      "vad": 0,
+      "priority": 1
+     },
+     "sizeKey": "4450e682",
+     "size": 2894,
+     "enable": false
+    }
+   ],
+   "enableOutput": 1,
+   "size": 26928,
+   "isOpen": true
+  },
+  {
+   "title": "tone_zh",
+   "configName": "TCFG_TONE_ZH_ENABLE",
+   "files": [
+    {
+     "name": "数字0",
+     "path": "%TOOL_PATH%\\resource\\earphone\\中文\\0.mp3",
+     "default": true,
+     "enable": true,
+     "outputName": "0",
+     "format": {
+      "value": "wts",
+      "simpleRate": "16000",
+      "bitRate": 16000,
+      "vad": 0,
+      "priority": 1
+     },
+     "sizeKey": "fd0d6971",
+     "size": 1212
+    },
+    {
+     "name": "数字1",
+     "path": "%TOOL_PATH%\\resource\\earphone\\中文\\1.mp3",
+     "default": true,
+     "enable": true,
+     "outputName": "1",
+     "format": {
+      "value": "wts",
+      "simpleRate": "16000",
+      "bitRate": 16000,
+      "vad": 0,
+      "priority": 1
+     },
+     "sizeKey": "1eece73b",
+     "size": 877
+    },
+    {
+     "name": "数字2",
+     "path": "%TOOL_PATH%\\resource\\earphone\\中文\\2.mp3",
+     "outputName": "2",
+     "default": true,
+     "enable": true,
+     "format": {
+      "value": "wts",
+      "simpleRate": "16000",
+      "bitRate": 16000,
+      "vad": 0,
+      "priority": 1
+     },
+     "sizeKey": "194ff5dc",
+     "size": 1078
+    },
+    {
+     "name": "数字3",
+     "path": "%TOOL_PATH%\\resource\\earphone\\中文\\3.mp3",
+     "outputName": "3",
+     "default": true,
+     "enable": true,
+     "format": {
+      "value": "wts",
+      "simpleRate": "16000",
+      "bitRate": 16000,
+      "vad": 0,
+      "priority": 1
+     },
+     "sizeKey": "276247e4",
+     "size": 1210
+    },
+    {
+     "name": "数字4",
+     "path": "%TOOL_PATH%\\resource\\earphone\\中文\\4.mp3",
+     "outputName": "4",
+     "default": true,
+     "enable": true,
+     "format": {
+      "value": "wts",
+      "simpleRate": "16000",
+      "bitRate": 16000,
+      "vad": 0,
+      "priority": 1
+     },
+     "sizeKey": "845fa71c",
+     "size": 1361
+    },
+    {
+     "name": "数字5",
+     "path": "%TOOL_PATH%\\resource\\earphone\\中文\\5.mp3",
+     "outputName": "5",
+     "default": true,
+     "enable": true,
+     "format": {
+      "value": "wts",
+      "simpleRate": "16000",
+      "bitRate": 16000,
+      "vad": 0,
+      "priority": 1
+     },
+     "sizeKey": "f0ab48d6",
+     "size": 1101
+    },
+    {
+     "name": "数字6",
+     "path": "%TOOL_PATH%\\resource\\earphone\\中文\\6.mp3",
+     "outputName": "6",
+     "default": true,
+     "enable": true,
+     "format": {
+      "value": "wts",
+      "simpleRate": "16000",
+      "bitRate": 16000,
+      "vad": 0,
+      "priority": 1
+     },
+     "sizeKey": "d1242b40",
+     "size": 1151
+    },
+    {
+     "name": "数字7",
+     "path": "%TOOL_PATH%\\resource\\earphone\\中文\\7.mp3",
+     "outputName": "7",
+     "default": true,
+     "enable": true,
+     "format": {
+      "value": "wts",
+      "simpleRate": "16000",
+      "bitRate": 16000,
+      "vad": 0,
+      "priority": 1
+     },
+     "sizeKey": "5d47d65f",
+     "size": 1166
+    },
+    {
+     "name": "数字8",
+     "path": "%TOOL_PATH%\\resource\\earphone\\中文\\8.mp3",
+     "outputName": "8",
+     "default": true,
+     "enable": true,
+     "format": {
+      "value": "wts",
+      "simpleRate": "16000",
+      "bitRate": 16000,
+      "vad": 0,
+      "priority": 1
+     },
+     "sizeKey": "900b0b80",
+     "size": 1061
+    },
+    {
+     "name": "数字9",
+     "path": "%TOOL_PATH%\\resource\\earphone\\中文\\9.mp3",
+     "outputName": "9",
+     "default": true,
+     "enable": true,
+     "format": {
+      "value": "wts",
+      "simpleRate": "16000",
+      "bitRate": 16000,
+      "vad": 0,
+      "priority": 1
+     },
+     "sizeKey": "7858e9e1",
+     "size": 1242
+    },
+    {
+     "name": "开机",
+     "path": "%TOOL_PATH%\\resource\\earphone\\中文\\power_on.mp3",
+     "outputName": "power_on",
+     "default": true,
+     "enable": true,
+     "format": {
+      "value": "wts",
+      "simpleRate": "16000",
+      "bitRate": 16000,
+      "vad": 0,
+      "priority": 1
+     },
+     "sizeKey": "f80d9a51",
+     "size": 1777
+    },
+    {
+     "name": "关机",
+     "path": "%TOOL_PATH%\\resource\\earphone\\中文\\power_off.mp3",
+     "outputName": "power_off",
+     "default": true,
+     "enable": true,
+     "format": {
+      "value": "wts",
+      "simpleRate": "16000",
+      "bitRate": 16000,
+      "vad": 0,
+      "priority": 1
+     },
+     "sizeKey": "5767b26f",
+     "size": 1644
+    },
+    {
+     "name": "低电",
+     "path": "%TOOL_PATH%\\resource\\earphone\\中文\\low_power.mp3",
+     "outputName": "low_power",
+     "default": true,
+     "enable": true,
+     "format": {
+      "value": "wts",
+      "simpleRate": "16000",
+      "bitRate": 16000,
+      "vad": 0,
+      "priority": 1
+     },
+     "sizeKey": "c697508f",
+     "size": 2975
+    },
+    {
+     "name": "最大音量",
+     "path": "%TOOL_PATH%\\resource\\earphone\\中文\\vol_max.mp3",
+     "outputName": "vol_max",
+     "default": true,
+     "enable": true,
+     "format": {
+      "value": "wts",
+      "simpleRate": "16000",
+      "bitRate": 16000,
+      "vad": 0,
+      "priority": 1
+     },
+     "sizeKey": "49951cc7",
+     "size": 2640
+    },
+    {
+     "name": "连接成功",
+     "path": "%TOOL_PATH%\\resource\\earphone\\中文\\connect.mp3",
+     "outputName": "bt_conn",
+     "default": true,
+     "enable": true,
+     "format": {
+      "value": "wts",
+      "simpleRate": "16000",
+      "bitRate": 16000,
+      "vad": 0,
+      "priority": 1
+     },
+     "sizeKey": "e775b984",
+     "size": 3268
+    },
+    {
+     "name": "连接断开",
+     "path": "%TOOL_PATH%\\resource\\earphone\\中文\\disconnect.mp3",
+     "outputName": "bt_dconn",
+     "default": true,
+     "enable": true,
+     "format": {
+      "value": "wts",
+      "simpleRate": "16000",
+      "bitRate": 16000,
+      "vad": 0,
+      "priority": 1
+     },
+     "sizeKey": "cc77a51b",
+     "size": 3432
+    },
+    {
+     "name": "响铃",
+     "path": "%TOOL_PATH%\\resource\\earphone\\ring.sin",
+     "outputName": "ring",
+     "default": true,
+     "enable": true,
+     "format": {
+      "value": "sin"
+     },
+     "sizeKey": "dcf4a209",
+     "size": 44
+    },
+    {
+     "name": "进入游戏模式",
+     "path": "%TOOL_PATH%\\resource\\earphone\\game_in.sin",
+     "outputName": "game_in",
+     "default": true,
+     "enable": true,
+     "format": {
+      "value": "sin"
+     },
+     "sizeKey": "71434949",
+     "size": 44
+    },
+    {
+     "name": "退出游戏模式",
+     "path": "%TOOL_PATH%\\resource\\earphone\\game_out.sin",
+     "outputName": "game_out",
+     "default": true,
+     "enable": true,
+     "format": {
+      "value": "sin"
+     },
+     "sizeKey": "b3b20c4a",
+     "size": 44
+    },
+    {
+     "name": "TWS连接",
+     "path": "%TOOL_PATH%\\resource\\earphone\\tws_conn.sin",
+     "outputName": "tws_conn",
+     "default": true,
+     "enable": true,
+     "format": {
+      "value": "sin"
+     },
+     "sizeKey": "19f5064",
+     "size": 44
+    },
+    {
+     "name": "TWS断开",
+     "path": "%TOOL_PATH%\\resource\\earphone\\tws_dconn.sin",
+     "outputName": "tws_dconn",
+     "default": true,
+     "enable": true,
+     "format": {
+      "value": "sin"
+     },
+     "sizeKey": "4ad9956a",
+     "size": 64
+    },
+    {
+     "name": "默认",
+     "path": "%TOOL_PATH%\\resource\\earphone\\normal.sin",
+     "outputName": "normal",
+     "default": true,
+     "enable": true,
+     "format": {
+      "value": "sin"
+     },
+     "sizeKey": "b5f2cce2",
+     "size": 44
+    },
+    {
+     "name": "ANC开",
+     "path": "%TOOL_PATH%\\resource\\earphone\\中文\\anc_on.wav",
+     "outputName": "anc_on",
+     "default": true,
+     "enable": true,
+     "format": {
+      "value": "wts",
+      "simpleRate": "16000",
+      "bitRate": 16000,
+      "vad": 0,
+      "priority": 1
+     },
+     "sizeKey": "36171dd8",
+     "size": 2392
+    },
+    {
+     "name": "ANC关",
+     "path": "%TOOL_PATH%\\resource\\earphone\\中文\\anc_off.wav",
+     "outputName": "anc_off",
+     "default": true,
+     "enable": true,
+     "format": {
+      "value": "wts",
+      "simpleRate": "16000",
+      "bitRate": 16000,
+      "vad": 0,
+      "priority": 1
+     },
+     "sizeKey": "6940c4e0",
+     "size": 1868
+    },
+    {
+     "name": "通透模式",
+     "path": "%TOOL_PATH%\\resource\\earphone\\中文\\anc_trans.wav",
+     "outputName": "anc_trans",
+     "default": true,
+     "enable": true,
+     "format": {
+      "value": "wts",
+      "simpleRate": "16000",
+      "bitRate": 16000,
+      "vad": 0,
+      "priority": 1
+     },
+     "sizeKey": "fa12e30a",
+     "size": 2274
+    },
+    {
+     "name": "按键音",
+     "path": "%TOOL_PATH%\\resource\\earphone\\key_tone.sin",
+     "outputName": "key_tone",
+     "default": true,
+     "enable": false,
+     "format": {
+      "value": "sin"
+     },
+     "sizeKey": "b6873b7",
+     "size": 44
+    },
+    {
+     "name": "bt模式",
+     "path": "%TOOL_PATH%\\resource\\earphone\\中文\\bt.mp3",
+     "outputName": "bt",
+     "format": {
+      "value": "wts",
+      "simpleRate": "16000",
+      "bitRate": 16000,
+      "vad": 0,
+      "priority": 1
+     },
+     "enable": false,
+     "sizeKey": "9adfd23e",
+     "size": 2544
+    },
+    {
+     "name": "linein模式",
+     "path": "%TOOL_PATH%\\resource\\earphone\\中文\\linein.mp3",
+     "outputName": "linein",
+     "format": {
+      "value": "wts",
+      "simpleRate": "16000",
+      "bitRate": 16000,
+      "vad": 0,
+      "priority": 1
+     },
+     "enable": false,
+     "sizeKey": "13145270",
+     "size": 3156
+    },
+    {
+     "name": "pc模式",
+     "path": "%TOOL_PATH%\\resource\\earphone\\中文\\pc.mp3",
+     "outputName": "pc",
+     "format": {
+      "value": "wts",
+      "simpleRate": "16000",
+      "bitRate": 16000,
+      "vad": 0,
+      "priority": 1
+     },
+     "enable": false,
+     "sizeKey": "fcb4dc9b",
+     "size": 2715
+    },
+    {
+     "name": "music模式",
+     "path": "%TOOL_PATH%\\resource\\earphone\\中文\\music.mp3",
+     "outputName": "music",
+     "format": {
+      "value": "wts",
+      "simpleRate": "16000",
+      "bitRate": 16000,
+      "vad": 0,
+      "priority": 1
+     },
+     "enable": false,
+     "sizeKey": "b2ce66e9",
+     "size": 2550
+    },
+    {
+     "name": "耳道自适应",
+     "path": "%TOOL_PATH%\\resource\\earphone\\中文\\adaptive.wav",
+     "outputName": "adaptive",
+     "format": {
+      "value": "wts",
+      "simpleRate": "16000",
+      "bitRate": 16000,
+      "vad": 0,
+      "priority": 1
+     },
+     "sizeKey": "2b7bc17a",
+     "size": 2461
+    },
+    {
+     "name": "智能免摘开",
+     "path": "%TOOL_PATH%\\resource\\earphone\\ICSD_ADT\\spkchat_on.mp3",
+     "outputName": "spkchat_on",
+     "format": {
+      "value": "wts",
+      "simpleRate": "16000",
+      "bitRate": 16000,
+      "vad": 0,
+      "priority": 1
+     },
+     "sizeKey": "214e3d28",
+     "size": 3732
+    },
+    {
+     "name": "智能免摘关",
+     "path": "%TOOL_PATH%\\resource\\earphone\\ICSD_ADT\\spkchat_off.mp3",
+     "outputName": "spkchat_off",
+     "format": {
+      "value": "wts",
+      "simpleRate": "16000",
+      "bitRate": 16000,
+      "vad": 0,
+      "priority": 1
+     },
+     "sizeKey": "5f2195f7",
+     "size": 3629
+    },
+    {
+     "name": "风噪检测开",
+     "path": "%TOOL_PATH%\\resource\\earphone\\ICSD_ADT\\winddet_on.mp3",
+     "outputName": "winddet_on",
+     "format": {
+      "value": "wts",
+      "simpleRate": "16000",
+      "bitRate": 16000,
+      "vad": 0,
+      "priority": 1
+     },
+     "sizeKey": "f0598c2c",
+     "size": 3816
+    },
+    {
+     "name": "风噪检测关",
+     "path": "%TOOL_PATH%\\resource\\earphone\\ICSD_ADT\\winddet_off.mp3",
+     "outputName": "winddet_off",
+     "format": {
+      "value": "wts",
+      "simpleRate": "16000",
+      "bitRate": 16000,
+      "vad": 0,
+      "priority": 1
+     },
+     "sizeKey": "bd79f58a",
+     "size": 3660
+    },
+    {
+     "name": "广域点击开",
+     "path": "%TOOL_PATH%\\resource\\earphone\\ICSD_ADT\\wclick_on.mp3",
+     "outputName": "wclick_on",
+     "format": {
+      "value": "wts",
+      "simpleRate": "16000",
+      "bitRate": 16000,
+      "vad": 0,
+      "priority": 1
+     },
+     "sizeKey": "e92d679a",
+     "size": 3459
+    },
+    {
+     "name": "广域点击关",
+     "path": "%TOOL_PATH%\\resource\\earphone\\ICSD_ADT\\wclick_off.mp3",
+     "outputName": "wclick_off",
+     "format": {
+      "value": "wts",
+      "simpleRate": "16000",
+      "bitRate": 16000,
+      "vad": 0,
+      "priority": 1
+     },
+     "sizeKey": "56ca7e21",
+     "size": 3331
+    },
+    {
+     "name": "贴合度检测",
+     "path": "%TOOL_PATH%\\resource\\earphone\\fit_dec_on.wav",
+     "outputName": "fit_det_on",
+     "format": {
+      "value": "wts",
+      "simpleRate": "16000",
+      "bitRate": 16000,
+      "vad": 0,
+      "priority": 1
+     },
+     "sizeKey": "32b2ee8d",
+     "size": 5058
+    },
+    {
+     "name": "cis模式",
+     "path": "%TOOL_PATH%\\resource\\earphone\\中文\\cis_mode.mp3",
+     "outputName": "cis_mode",
+     "format": {
+      "value": "wts",
+      "simpleRate": "16000",
+      "bitRate": 16000,
+      "vad": 0,
+      "priority": 1
+     },
+     "sizeKey": "45f4dd4",
+     "size": 4073,
+     "enable": false
+    },
+    {
+     "name": "cis连接成功",
+     "path": "%TOOL_PATH%\\resource\\earphone\\中文\\cis_connect.mp3",
+     "outputName": "cis_conn",
+     "format": {
+      "value": "wts",
+      "simpleRate": "16000",
+      "bitRate": 16000,
+      "vad": 0,
+      "priority": 1
+     },
+     "sizeKey": "d8e08cc7",
+     "size": 4801,
+     "enable": false
+    },
+    {
+     "name": "cis连接断开",
+     "path": "%TOOL_PATH%\\resource\\earphone\\中文\\cis_disconnect.mp3",
+     "outputName": "cis_dconn",
+     "format": {
+      "value": "wts",
+      "simpleRate": "16000",
+      "bitRate": 16000,
+      "vad": 0,
+      "priority": 1
+     },
+     "sizeKey": "de93fbe2",
+     "size": 4448,
+     "enable": false
+    },
+    {
+     "name": "edr模式",
+     "path": "%TOOL_PATH%\\resource\\earphone\\中文\\edr_mode.mp3",
+     "outputName": "edr_mode",
+     "format": {
+      "value": "wts",
+      "simpleRate": "16000",
+      "bitRate": 16000,
+      "vad": 0,
+      "priority": 1
+     },
+     "sizeKey": "6ecb1a67",
+     "size": 4600,
+     "enable": false
+    }
+   ],
+   "enableOutput": 0,
+   "size": 35392,
+   "isOpen": false
+  }
+ ],
+ "version": {
+  "code": 1,
+  "tool": "4.4.0"
+ }
+}

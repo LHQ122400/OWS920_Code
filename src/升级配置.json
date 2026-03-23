@@ -1,0 +1,1046 @@
+{
+ "fields": [
+  {
+   "__config__": {
+    "layout": "rowFormItem",
+    "tag": "group",
+    "tagIcon": "row",
+    "layoutTree": true,
+    "componentName": "升级选择",
+    "showComponentName": true,
+    "dataType": [],
+    "document": "https://element.eleme.cn/#/zh-CN/component/layout#row-attributes",
+    "template": "",
+    "span": 24,
+    "formId": 147,
+    "renderKey": "1471646373916646",
+    "children": [
+     {
+      "__config__": {
+       "layout": "rowFormItem",
+       "tag": "group",
+       "tagIcon": "row",
+       "layoutTree": true,
+       "componentName": "row_107",
+       "enableUuid": "",
+       "showComponentName": false,
+       "dataType": [
+        "8",
+        "1"
+       ],
+       "template": "",
+       "span": 24,
+       "formId": 107,
+       "renderKey": "1071680078480754",
+       "children": [
+        {
+         "__config__": {
+          "label": "设备升级",
+          "tag": "el-switch",
+          "tagIcon": "switch",
+          "defaultValue": 0,
+          "span": 6,
+          "showLabel": true,
+          "labelWidth": null,
+          "layout": "colFormItem",
+          "required": false,
+          "regList": [],
+          "changeTag": true,
+          "dataType": [
+           "8",
+           "-1"
+          ],
+          "formId": 115,
+          "renderKey": "1151679910658834",
+          "originValue": 0,
+          "saveWay": "macro",
+          "eventField": [],
+          "uuid": "TCFG_UPDATE_STORAGE_DEV_EN",
+          "tip": "sd卡和u盘升级需要8K空间，挂载文件系统需要fat32"
+         },
+         "style": {},
+         "disabled": true,
+         "active-text": "",
+         "inactive-text": "",
+         "active-color": null,
+         "inactive-color": null,
+         "active-value": 1,
+         "inactive-value": 0,
+         "id": "id_1679910658834_15",
+         "__vModel__": "field115"
+        },
+        {
+         "__config__": {
+          "label": "ble蓝牙升级",
+          "tag": "el-switch",
+          "tagIcon": "switch",
+          "defaultValue": 1,
+          "span": 6,
+          "showLabel": true,
+          "labelWidth": null,
+          "layout": "colFormItem",
+          "required": false,
+          "regList": [],
+          "changeTag": true,
+          "dataType": [
+           "8",
+           "-1"
+          ],
+          "formId": 102,
+          "renderKey": "1021680051815612",
+          "saveWay": "macro",
+          "uuid": "TCFG_UPDATE_BLE_TEST_EN",
+          "originValue": 1,
+          "eventField": [],
+          "tip": "BLE升级最小需要0xc000空间"
+         },
+         "style": {},
+         "disabled": false,
+         "active-text": "",
+         "inactive-text": "",
+         "active-color": null,
+         "inactive-color": null,
+         "active-value": 1,
+         "inactive-value": 0,
+         "id": "id_1680051815612_24",
+         "__vModel__": "field102"
+        },
+        {
+         "__config__": {
+          "label": "edr蓝牙升级",
+          "tag": "el-switch",
+          "tagIcon": "switch",
+          "defaultValue": 1,
+          "span": 6,
+          "showLabel": true,
+          "labelWidth": null,
+          "layout": "colFormItem",
+          "required": false,
+          "regList": [],
+          "changeTag": true,
+          "dataType": [
+           "8",
+           "-1"
+          ],
+          "formId": 116,
+          "renderKey": "1161679910694154",
+          "saveWay": "macro",
+          "uuid": "TCFG_UPDATE_BT_LMP_EN",
+          "originValue": 1,
+          "emptyValue": "",
+          "tip": "edr升级最小需要0x9000空间",
+          "eventField": []
+         },
+         "style": {},
+         "disabled": false,
+         "active-text": "",
+         "inactive-text": "",
+         "active-color": null,
+         "inactive-color": null,
+         "active-value": 1,
+         "inactive-value": 0,
+         "id": "id_1679910694154_16",
+         "__vModel__": "field116"
+        }
+       ],
+       "eventField": [],
+       "paddingLeft": ""
+      },
+      "type": "default",
+      "justify": "start",
+      "align": "top",
+      "style": {
+       "height": "60px",
+       "paddingLeft": "0px"
+      },
+      "id": "id_1680078480754_4"
+     },
+     {
+      "__config__": {
+       "layout": "rowFormItem",
+       "tag": "group",
+       "tagIcon": "row",
+       "layoutTree": true,
+       "componentName": "row_107",
+       "enableUuid": "",
+       "showComponentName": false,
+       "dataType": [
+        "8",
+        "1"
+       ],
+       "template": "",
+       "span": 24,
+       "formId": 107,
+       "renderKey": "1071680078326456",
+       "children": [
+        {
+         "__config__": {
+          "label": "测试盒串口升级",
+          "tag": "el-switch",
+          "tagIcon": "switch",
+          "defaultValue": 1,
+          "span": 6,
+          "showLabel": true,
+          "labelWidth": 120,
+          "layout": "colFormItem",
+          "required": false,
+          "regList": [],
+          "changeTag": true,
+          "dataType": [
+           "8",
+           "-1"
+          ],
+          "formId": 103,
+          "renderKey": "1031680051818019",
+          "saveWay": "macro",
+          "uuid": "TCFG_TEST_BOX_ENABLE",
+          "eventField": [],
+          "originValue": 1,
+          "tip": "测试盒串口不占用flash"
+         },
+         "style": {},
+         "disabled": false,
+         "active-text": "",
+         "inactive-text": "",
+         "active-color": null,
+         "inactive-color": null,
+         "active-value": 1,
+         "inactive-value": 0,
+         "id": "id_1680051818019_25",
+         "__vModel__": "field103"
+        },
+        {
+         "__config__": {
+          "label": "普通io串口升级",
+          "tag": "el-switch",
+          "tagIcon": "switch",
+          "defaultValue": 0,
+          "span": 6,
+          "showLabel": true,
+          "labelWidth": 120,
+          "layout": "colFormItem",
+          "required": false,
+          "regList": [],
+          "changeTag": true,
+          "dataType": [
+           "8",
+           "-1"
+          ],
+          "formId": 104,
+          "renderKey": "1041680052085356",
+          "saveWay": "macro",
+          "uuid": "TCFG_UPDATE_UART_IO_EN",
+          "originValue": 0,
+          "tip": "空间最小需要0x4000,需要选择主从机"
+         },
+         "style": {},
+         "disabled": true,
+         "active-text": "",
+         "inactive-text": "",
+         "active-color": null,
+         "inactive-color": null,
+         "active-value": 1,
+         "inactive-value": 0,
+         "id": "id_1680052085356_26",
+         "__vModel__": "field104"
+        },
+        {
+         "__config__": {
+          "label": "串口升级主从机选择",
+          "labelWidth": 150,
+          "showLabel": true,
+          "tag": "el-radio-group",
+          "tagIcon": "radio",
+          "changeTag": true,
+          "defaultValue": 0,
+          "layout": "colFormItem",
+          "span": 6,
+          "optionType": "default",
+          "regList": [],
+          "required": false,
+          "border": false,
+          "dataType": [
+           "8",
+           "-1"
+          ],
+          "formId": 109,
+          "renderKey": "1091680081670181",
+          "originValue": 0,
+          "saveWay": "macro",
+          "uuid": "TCFG_UPDATE_UART_ROLE",
+          "eventField": []
+         },
+         "__slot__": {
+          "options": [
+           {
+            "label": "主机",
+            "value": 1
+           },
+           {
+            "label": "从机",
+            "value": 0
+           }
+          ]
+         },
+         "style": {
+          "width": "100%"
+         },
+         "size": "medium",
+         "disabled": true,
+         "id": "id_1680081670181_6",
+         "__vModel__": "field109"
+        }
+       ],
+       "eventField": [],
+       "paddingLeft": ""
+      },
+      "type": "default",
+      "justify": "start",
+      "align": "top",
+      "style": {
+       "height": "60px",
+       "paddingLeft": "0px"
+      },
+      "id": "id_1680078326456_3"
+     },
+     {
+      "__config__": {
+       "layout": "rowFormItem",
+       "tag": "group",
+       "tagIcon": "row",
+       "layoutTree": true,
+       "componentName": "双备份",
+       "enableUuid": "",
+       "showComponentName": true,
+       "dataType": [
+        "8",
+        "1"
+       ],
+       "status": 0,
+       "template": "",
+       "hideAddTemplate": false,
+       "span": 24,
+       "formId": 155,
+       "renderKey": "1551757038024850",
+       "children": [
+        {
+         "__config__": {
+          "label": "支持双备份升级",
+          "tag": "el-switch",
+          "tagIcon": "switch",
+          "defaultValue": 0,
+          "span": 6,
+          "showLabel": true,
+          "labelWidth": 180,
+          "layout": "colFormItem",
+          "required": false,
+          "regList": [],
+          "changeTag": true,
+          "status": 0,
+          "dataType": [
+           "8",
+           "-1"
+          ],
+          "formId": 155,
+          "renderKey": "1551757039678651",
+          "eventField": [],
+          "saveWay": "macro",
+          "uuid": "TCFG_DUAL_BANK_ENABLE",
+          "formItemWidth": ""
+         },
+         "style": {},
+         "disabled": false,
+         "active-text": "",
+         "inactive-text": "",
+         "active-color": null,
+         "inactive-color": null,
+         "active-value": 1,
+         "inactive-value": 0,
+         "id": "id_1757039678651_0",
+         "__vModel__": "field155"
+        },
+        {
+         "__config__": {
+          "label": "允许边升级边播歌",
+          "tag": "el-switch",
+          "tagIcon": "switch",
+          "defaultValue": 0,
+          "span": 6,
+          "showLabel": true,
+          "labelWidth": 180,
+          "layout": "colFormItem",
+          "required": false,
+          "regList": [],
+          "changeTag": true,
+          "status": 0,
+          "dataType": [
+           "8",
+           "-1"
+          ],
+          "formId": 121,
+          "renderKey": "1211693464424777",
+          "eventField": [],
+          "saveWay": "macro",
+          "uuid": "TCFG_DUAL_BANK_UPDATE_NO_ERASE"
+         },
+         "style": {},
+         "disabled": false,
+         "active-text": "",
+         "inactive-text": "",
+         "active-color": null,
+         "inactive-color": null,
+         "active-value": 1,
+         "inactive-value": 0,
+         "id": "id_1693464424777_1",
+         "__vModel__": "field121"
+        },
+        {
+         "__config__": {
+          "label": "压缩双备份",
+          "tag": "el-switch",
+          "tagIcon": "switch",
+          "defaultValue": 0,
+          "span": 6,
+          "showLabel": true,
+          "labelWidth": 180,
+          "layout": "colFormItem",
+          "required": false,
+          "regList": [],
+          "changeTag": true,
+          "status": 0,
+          "dataType": [
+           "8",
+           "-1"
+          ],
+          "formId": 101,
+          "renderKey": "1011753066292357",
+          "eventField": [],
+          "saveWay": "macro",
+          "uuid": "TCFG_UPDATE_COMPRESS",
+          "tip": "必须同时开启双备份选项"
+         },
+         "style": {},
+         "disabled": false,
+         "active-text": "",
+         "inactive-text": "",
+         "active-color": null,
+         "inactive-color": null,
+         "active-value": 1,
+         "inactive-value": 0,
+         "id": "id_1753066292357_0",
+         "__vModel__": "field101"
+        }
+       ],
+       "eventField": [],
+       "saveWay": "macro",
+       "uuid": ""
+      },
+      "type": "default",
+      "justify": "start",
+      "align": "top",
+      "style": {
+       "height": "100px",
+       "paddingLeft": "0px"
+      },
+      "id": "id_1757038024850_0"
+     },
+     {
+      "__config__": {
+       "layout": "rowFormItem",
+       "tag": "group",
+       "tagIcon": "row",
+       "layoutTree": true,
+       "componentName": "多芯片升级",
+       "enableUuid": "",
+       "showComponentName": true,
+       "dataType": [
+        "8",
+        "1"
+       ],
+       "status": 0,
+       "template": "",
+       "hideAddTemplate": false,
+       "span": 24,
+       "formId": 102,
+       "renderKey": "1021765247374203",
+       "children": [
+        {
+         "__config__": {
+          "label": "支持多芯片交互升级",
+          "tag": "el-switch",
+          "tagIcon": "switch",
+          "defaultValue": 0,
+          "span": 6,
+          "showLabel": true,
+          "labelWidth": 180,
+          "layout": "colFormItem",
+          "required": false,
+          "regList": [],
+          "changeTag": true,
+          "status": 0,
+          "dataType": [
+           "8",
+           "1"
+          ],
+          "formId": 101,
+          "renderKey": "1011765247437279",
+          "eventField": [],
+          "formItemWidth": "",
+          "uuid": "CONFIG_UPDATE_MUTIL_CPU_UART",
+          "saveWay": "macro"
+         },
+         "style": {},
+         "disabled": false,
+         "active-text": "",
+         "inactive-text": "",
+         "active-color": null,
+         "inactive-color": null,
+         "active-value": 1,
+         "inactive-value": 0,
+         "id": "id_1765247437279_2",
+         "__vModel__": "field101"
+        },
+        {
+         "__config__": {
+          "label": "唯一设备号",
+          "labelWidth": null,
+          "showLabel": true,
+          "changeTag": true,
+          "tag": "el-input",
+          "tagIcon": "input",
+          "defaultValue": "0",
+          "required": false,
+          "layout": "colFormItem",
+          "span": 6,
+          "regList": [],
+          "status": 0,
+          "dataType": [
+           "string",
+           "macro"
+          ],
+          "formId": 101,
+          "renderKey": "1011765247558856",
+          "eventField": [],
+          "saveWay": "macro",
+          "uuid": "CONFIG_UPDATE_MACHINE_NUM"
+         },
+         "__slot__": {
+          "prepend": "",
+          "append": ""
+         },
+         "placeholder": "请输入唯一设备号",
+         "style": {
+          "width": "100%"
+         },
+         "clearable": true,
+         "prefix-icon": "",
+         "suffix-icon": "",
+         "maxlength": null,
+         "show-word-limit": false,
+         "readonly": false,
+         "disabled": false,
+         "id": "id_1765247558856_3",
+         "__vModel__": "field101"
+        },
+        {
+         "__config__": {
+          "label": "是否固定为主机",
+          "tag": "el-switch",
+          "tagIcon": "switch",
+          "defaultValue": 0,
+          "span": 6,
+          "showLabel": true,
+          "labelWidth": 180,
+          "layout": "colFormItem",
+          "required": false,
+          "regList": [],
+          "changeTag": true,
+          "status": 0,
+          "dataType": [
+           "8",
+           "1"
+          ],
+          "formId": 101,
+          "renderKey": "1011765247633694",
+          "eventField": [],
+          "tip": "在三个及以上芯片交互下需要固定一个主机",
+          "uuid": "CONFIG_UPDATE_MUTIL_CPU_MASTER",
+          "saveWay": "const"
+         },
+         "style": {},
+         "disabled": false,
+         "active-text": "",
+         "inactive-text": "",
+         "active-color": null,
+         "inactive-color": null,
+         "active-value": 1,
+         "inactive-value": 0,
+         "id": "id_1765247633694_4",
+         "__vModel__": "field101"
+        },
+        {
+         "__config__": {
+          "label": "TX_IO选择",
+          "showLabel": true,
+          "labelWidth": null,
+          "tag": "el-select",
+          "tagIcon": "select",
+          "layout": "colFormItem",
+          "span": 6,
+          "required": false,
+          "regList": [],
+          "changeTag": true,
+          "searchSource": false,
+          "dataType": [
+           "macro"
+          ],
+          "document": "https://element.eleme.cn/#/zh-CN/component/select",
+          "formId": 148,
+          "renderKey": "1481646373947325",
+          "eventField": [
+           "device",
+           "gpio"
+          ],
+          "saveWay": "macro",
+          "defaultValue": "id_1651200755336_11",
+          "uuid": "CONFIG_UPDATE_MUTIL_CPU_UART_TX_PIN",
+          "originValue": "id_1651200755336_11"
+         },
+         "__slot__": {
+          "options": [
+           {
+            "label": "IO_PORTA_00",
+            "value": "id_1647485267192_66"
+           },
+           {
+            "label": "IO_PORTA_01",
+            "value": "id_1647485267192_67"
+           },
+           {
+            "label": "IO_PORTA_02",
+            "value": "id_1647485267192_68"
+           },
+           {
+            "label": "IO_PORTA_03",
+            "value": "id_1647485267192_69"
+           },
+           {
+            "label": "IO_PORTA_04",
+            "value": "id_1647485267192_70"
+           },
+           {
+            "label": "IO_PORTA_05",
+            "value": "id_1647485267192_71"
+           },
+           {
+            "label": "IO_PORTA_06",
+            "value": "id_1647485267192_72"
+           },
+           {
+            "label": "IO_PORTB_00",
+            "value": "id_1647485267192_74"
+           },
+           {
+            "label": "IO_PORTB_01",
+            "value": "id_1647485267192_75"
+           },
+           {
+            "label": "IO_PORTB_02",
+            "value": "id_1647485267192_76"
+           },
+           {
+            "label": "IO_PORTB_03",
+            "value": "id_1647485267192_77"
+           },
+           {
+            "label": "IO_PORTB_04",
+            "value": "id_1647485267192_78"
+           },
+           {
+            "label": "IO_PORTC_00",
+            "value": "id_1647485267192_82"
+           },
+           {
+            "label": "IO_PORTC_01",
+            "value": "id_1647485267192_83"
+           },
+           {
+            "label": "IO_PORTC_02",
+            "value": "id_1647485267192_84"
+           },
+           {
+            "label": "IO_PORTC_03",
+            "value": "id_1647485267192_85"
+           },
+           {
+            "label": "IO_PORTC_04",
+            "value": "id_1647485267192_86"
+           },
+           {
+            "label": "IO_PORTC_05",
+            "value": "id_1647485267192_87"
+           },
+           {
+            "label": "IO_PORTC_06",
+            "value": "id_1647485267192_88"
+           },
+           {
+            "label": "IO_PORTC_07",
+            "value": "id_1647485267192_89"
+           },
+           {
+            "label": "IO_PORTD_00",
+            "value": "id_1651200719084_10"
+           },
+           {
+            "label": "IO_PORTD_01",
+            "value": "id_1651200755336_11"
+           },
+           {
+            "label": "IO_PORTD_02",
+            "value": "id_1651200759198_12"
+           },
+           {
+            "label": "IO_PORTD_03",
+            "value": "id_1651200760502_13"
+           },
+           {
+            "label": "IO_PORTD_04",
+            "value": "id_1651200761897_14"
+           },
+           {
+            "label": "IO_PORTD_05",
+            "value": "id_1651200763262_15"
+           },
+           {
+            "label": "IO_PORTD_06",
+            "value": "id_1651200764534_16"
+           },
+           {
+            "label": "IO_PORTD_07",
+            "value": "id_1693531000542_0"
+           },
+           {
+            "label": "IO_PORTD_08",
+            "value": "id_1693531023340_1"
+           },
+           {
+            "label": "IO_PORTD_09",
+            "value": "id_1693531033243_2"
+           },
+           {
+            "label": "IO_PORTF_00",
+            "value": "id_1685018728435_3"
+           },
+           {
+            "label": "IO_PORTF_01",
+            "value": "id_1685018728931_4"
+           },
+           {
+            "label": "IO_PORTF_02",
+            "value": "id_1685018729499_5"
+           },
+           {
+            "label": "IO_PORTF_03",
+            "value": "id_1685018729987_6"
+           },
+           {
+            "label": "IO_PORTF_04",
+            "value": "id_1685018730475_7"
+           },
+           {
+            "label": "IO_PORTF_05",
+            "value": "id_1685018826466_8"
+           },
+           {
+            "label": "IO_PORTP_00",
+            "value": "id_1685018828649_12"
+           },
+           {
+            "label": "IO_PORT_LDOIN",
+            "value": "id_1685018828937_13"
+           },
+           {
+            "label": "IO_PORT_DP",
+            "value": "id_1685018829257_14"
+           },
+           {
+            "label": "IO_PORT_DM",
+            "value": "id_1685018829513_15"
+           },
+           {
+            "label": "NO_CONFIG_PORT",
+            "value": "id_1764569053792_0"
+           }
+          ]
+         },
+         "placeholder": "请选择TX_IO选择",
+         "style": {
+          "width": "100%"
+         },
+         "clearable": true,
+         "disabled": false,
+         "filterable": false,
+         "multiple": false,
+         "__vModel__": "field148",
+         "searchSource": true,
+         "id": "id_1765264832161_0"
+        },
+        {
+         "__config__": {
+          "label": "RX_IO选择",
+          "showLabel": true,
+          "labelWidth": null,
+          "tag": "el-select",
+          "tagIcon": "select",
+          "layout": "colFormItem",
+          "span": 6,
+          "required": false,
+          "regList": [],
+          "changeTag": true,
+          "searchSource": false,
+          "dataType": [
+           "macro"
+          ],
+          "document": "https://element.eleme.cn/#/zh-CN/component/select",
+          "formId": 148,
+          "renderKey": "1481646373947325",
+          "eventField": [
+           "device",
+           "gpio"
+          ],
+          "saveWay": "macro",
+          "defaultValue": "id_1651200755336_11",
+          "uuid": "CONFIG_UPDATE_MUTIL_CPU_UART_RX_PIN",
+          "originValue": "id_1651200755336_11"
+         },
+         "__slot__": {
+          "options": [
+           {
+            "label": "IO_PORTA_00",
+            "value": "id_1647485267192_66"
+           },
+           {
+            "label": "IO_PORTA_01",
+            "value": "id_1647485267192_67"
+           },
+           {
+            "label": "IO_PORTA_02",
+            "value": "id_1647485267192_68"
+           },
+           {
+            "label": "IO_PORTA_03",
+            "value": "id_1647485267192_69"
+           },
+           {
+            "label": "IO_PORTA_04",
+            "value": "id_1647485267192_70"
+           },
+           {
+            "label": "IO_PORTA_05",
+            "value": "id_1647485267192_71"
+           },
+           {
+            "label": "IO_PORTA_06",
+            "value": "id_1647485267192_72"
+           },
+           {
+            "label": "IO_PORTB_00",
+            "value": "id_1647485267192_74"
+           },
+           {
+            "label": "IO_PORTB_01",
+            "value": "id_1647485267192_75"
+           },
+           {
+            "label": "IO_PORTB_02",
+            "value": "id_1647485267192_76"
+           },
+           {
+            "label": "IO_PORTB_03",
+            "value": "id_1647485267192_77"
+           },
+           {
+            "label": "IO_PORTB_04",
+            "value": "id_1647485267192_78"
+           },
+           {
+            "label": "IO_PORTC_00",
+            "value": "id_1647485267192_82"
+           },
+           {
+            "label": "IO_PORTC_01",
+            "value": "id_1647485267192_83"
+           },
+           {
+            "label": "IO_PORTC_02",
+            "value": "id_1647485267192_84"
+           },
+           {
+            "label": "IO_PORTC_03",
+            "value": "id_1647485267192_85"
+           },
+           {
+            "label": "IO_PORTC_04",
+            "value": "id_1647485267192_86"
+           },
+           {
+            "label": "IO_PORTC_05",
+            "value": "id_1647485267192_87"
+           },
+           {
+            "label": "IO_PORTC_06",
+            "value": "id_1647485267192_88"
+           },
+           {
+            "label": "IO_PORTC_07",
+            "value": "id_1647485267192_89"
+           },
+           {
+            "label": "IO_PORTD_00",
+            "value": "id_1651200719084_10"
+           },
+           {
+            "label": "IO_PORTD_01",
+            "value": "id_1651200755336_11"
+           },
+           {
+            "label": "IO_PORTD_02",
+            "value": "id_1651200759198_12"
+           },
+           {
+            "label": "IO_PORTD_03",
+            "value": "id_1651200760502_13"
+           },
+           {
+            "label": "IO_PORTD_04",
+            "value": "id_1651200761897_14"
+           },
+           {
+            "label": "IO_PORTD_05",
+            "value": "id_1651200763262_15"
+           },
+           {
+            "label": "IO_PORTD_06",
+            "value": "id_1651200764534_16"
+           },
+           {
+            "label": "IO_PORTD_07",
+            "value": "id_1693531000542_0"
+           },
+           {
+            "label": "IO_PORTD_08",
+            "value": "id_1693531023340_1"
+           },
+           {
+            "label": "IO_PORTD_09",
+            "value": "id_1693531033243_2"
+           },
+           {
+            "label": "IO_PORTF_00",
+            "value": "id_1685018728435_3"
+           },
+           {
+            "label": "IO_PORTF_01",
+            "value": "id_1685018728931_4"
+           },
+           {
+            "label": "IO_PORTF_02",
+            "value": "id_1685018729499_5"
+           },
+           {
+            "label": "IO_PORTF_03",
+            "value": "id_1685018729987_6"
+           },
+           {
+            "label": "IO_PORTF_04",
+            "value": "id_1685018730475_7"
+           },
+           {
+            "label": "IO_PORTF_05",
+            "value": "id_1685018826466_8"
+           },
+           {
+            "label": "IO_PORTP_00",
+            "value": "id_1685018828649_12"
+           },
+           {
+            "label": "IO_PORT_LDOIN",
+            "value": "id_1685018828937_13"
+           },
+           {
+            "label": "IO_PORT_DP",
+            "value": "id_1685018829257_14"
+           },
+           {
+            "label": "IO_PORT_DM",
+            "value": "id_1685018829513_15"
+           },
+           {
+            "label": "NO_CONFIG_PORT",
+            "value": "id_1764569053792_0"
+           }
+          ]
+         },
+         "placeholder": "请选择RX_IO选择",
+         "style": {
+          "width": "100%"
+         },
+         "clearable": true,
+         "disabled": false,
+         "filterable": false,
+         "multiple": false,
+         "__vModel__": "field148",
+         "searchSource": true,
+         "id": "id_1765264834345_1"
+        }
+       ],
+       "eventField": []
+      },
+      "type": "default",
+      "justify": "start",
+      "align": "top",
+      "style": {
+       "height": "180px",
+       "paddingLeft": "0px"
+      },
+      "id": "id_1765247374203_1"
+     }
+    ],
+    "uuid": "",
+    "saveWay": "",
+    "enableUuid": "TCFG_UPDATE_ENABLE",
+    "disable": false,
+    "eventField": [],
+    "formItemWidth": "",
+    "tipAlways": false,
+    "showResetBtn": false
+   },
+   "type": "default",
+   "justify": "start",
+   "align": "top",
+   "style": {
+    "height": "600px",
+    "paddingLeft": "0px"
+   },
+   "id": "id_1647484466450_52",
+   "show-text": false
+  }
+ ],
+ "formName": "选项卡名称",
+ "formRef": "elForm",
+ "formModel": "formData",
+ "size": "small",
+ "labelPosition": "right",
+ "labelWidth": 100,
+ "formRules": "rules",
+ "gutter": 15,
+ "disabled": false,
+ "span": 6,
+ "formBtns": false,
+ "maxFormId": 464,
+ "version": {
+  "code": 1,
+  "tool": "4.4.0"
+ }
+}
