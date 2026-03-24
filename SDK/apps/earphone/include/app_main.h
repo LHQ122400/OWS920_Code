@@ -56,7 +56,7 @@
 #define MMI_CC_BT_SUPPORT_LHDC                        0
 
 #define MMI_CC_TONE_VOL_ADJUST                         1
- #define D_DEFULAT_TONE_VOL_LEVEL      7
+ #define D_DEFULAT_TONE_VOL_LEVEL      8
  
 #define MMI_CC_POWEROFF_BEFORE_WRITE_VM               1
 #define MMI_CC_TWS_SYNC_USER_DATA                     1
